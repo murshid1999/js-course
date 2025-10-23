@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Advanced function</title>
+    </head>
+    <body>
+        <button class="jsBtn">click</button>
+        <script>
+          // filter 
+
+          const value = [1,2,3,-5,10].filter((value,index)=>{
+            /*if (value>0){
+                return true
+            }
+            else{
+                return false
+            }
+                */
+               return value>0;
+          })
+            
+            
+          console.log(value)
+
+          const valuemap = [1,2,3,-5,10].map((value,index)=>{
+            /*if (value>0){
+                return true
+            }
+            else{
+                return false
+            }
+                */
+               return value*2;
+          })
+            
+            
+          console.log(valuemap)
+
+
+
+          //using arrow function
+
+          const avalue = [1,2,3,-5,10].filter(value=> value>0);
+            
+            
+          console.log(avalue)
+
+          const avaluemap = [1,2,3,-5,10].map(value=> value*2)
+            
+            
+          console.log(avaluemap)
+
+          //closure
+          // we can access only in the function. it will delete after use
+        </script>
+    </body>
+</html>

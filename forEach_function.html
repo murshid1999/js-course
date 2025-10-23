@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Advanced function</title>
+    </head>
+    <body>
+        
+        <script>
+        
+        ['hello','yes','ok come'].forEach(function(value,index){
+            console.log("value--->",value,'--',index)
+
+        })
+        /*
+        ['hello','yes','ok come'].forEach(function(value,index){
+            if (value==='yes'){
+                return; //same like continue works in for loop
+            }
+            console.log("value--->",value,'--',index)
+
+        })
+            */
+
+        //Arrow function
+        const arrowFun = () =>{
+            console.log("hello")
+        }
+
+        ['hello','yes','ok come'].forEach((value,index)=>{
+            if (value==='yes'){
+                return; //same like continue works in for loop
+            }
+            console.log("value--->",value,'--',index)
+
+        })
+        // oneline
+
+        const onelie = ()=> 2+3
+        console.log(onelie())
+        </script>
+    </body>
+</html>

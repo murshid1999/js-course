@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Advanced function</title>
+    </head>
+    <body>
+        
+        <script>
+            
+           /* functions are values*/
+           //hoisting 
+           //Anonymous function
+           const data = function(){
+            console.log('hello')
+           }
+           data()
+           
+           // functions in object
+           Object1 = {
+            num:1,
+            fun: function (){
+                console.log('fun here')
+            }
+           };
+           console.log(Object1.fun())
+
+           //call back
+           function run(par){
+            par()
+           }
+           run(function(){
+            console.log('hello boss')
+           })
+
+
+</script>
+    </body>
+</html>
