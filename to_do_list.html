@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>To do list</title>
+    </head>
+    <style>
+        .deleteBtn{
+            background-color: red;
+            color: white;
+            border: none;
+            padding: 4px 10px;
+        }
+        .paraLine{
+            margin-right: 10px;
+        }
+        .js-container,
+        .addJs{
+            display: grid;
+            grid-template-columns: 150px 100px 60px;
+            column-gap: 10px;
+            row-gap: 3px;
+        }
+        .addJs{
+            margin-bottom: 10px;
+        }
+        .valueInput{
+            padding-left: 2px;
+        }
+
+    </style>
+    <body>
+        <p>To do list</p>
+        <div class="addJs">
+            <input placeholder="to do name" class="valueInput">
+            <input type="date" class="jsdate">
+            <button onclick="add()">add</button>
+        </div>
+    
+        <div class="js-container"></div>
+        <script src="scripts/todo.js"></script>
+
+    </body>
+</html>

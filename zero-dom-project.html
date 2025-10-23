@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>DOM</title>
+    </head>
+    <body>
+        
+        <p>Hello</p>
+        <button class="subscribe-button"
+        onclick="changeName()"
+        >Subscribe</button>
+        <script>
+            function changeName(){
+                const btn = document.querySelector('.subscribe-button')
+                console.log(btn.innerText)
+                if (btn.innerText=== 'Subscribe'){
+                    btn.innerHTML = 'Subscribed'
+                }
+                else{
+                    btn.innerHTML ='Subscribe'
+                }
+                    }
+        </script>
+    </body>
+</html>
